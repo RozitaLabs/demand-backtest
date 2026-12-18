@@ -39,4 +39,4 @@ The script saves a chart and a daily prediction ledger. Supply promotion plans a
 
 Start with 12 weeks of history. Fit ordinary least squares on an expanding window using a time trend, six weekday indicators, an intercept and the promotion flag. Forecast seven days together, clip negative predictions to zero, then advance seven days. Exclude incomplete final weeks. A test changes all future demand values and verifies that the first week's forecasts stay fixed.
 
-AI-assisted portfolio demonstration. All included results use simulated data.
+All included results use simulated data.
